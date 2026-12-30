@@ -67,7 +67,7 @@ Run on December 31, 2026, in a free ClickUp workspace with the 108 sample tasks:
 - One change of each kind was made and undone. After the undo, a comparison of all 108 tasks with the start showed no difference.
 - Then all 21 proposed changes were made and read back. A comparison of the task data showed these changes and nothing else.
 - When ClickUp said "too many requests", the program waited and went on.
-- The guard ran in Cloudflare's local runtime. Four signed test events for one task gave one comment and one tag, and the tag went away when the date was filled in.
+- The guard runs on Cloudflare, connected to this workspace with a ClickUp webhook. A new task without owner and date had one comment and the tag after about 2 seconds. ClickUp sent 9 events for that task, and it stayed at one comment. The tag went away when owner and date were filled in.
 
 ![The comment and the tag of the guard in ClickUp](public/guard.png)
 
@@ -87,7 +87,6 @@ After the first run the rules learned that "the bakery" is a client, and that a 
 
 ## What it does not do
 
-- The guard has only had test events so far, not yet events sent by ClickUp itself.
 - The workspace had one member, so giving tasks to different people is only tested against the copy.
 - A change can start your own ClickUp automations and notifications, and undo does not take those back. Look at them first and pause what is in the way.
 - It does not see archived lists and archived tasks, private items the token has no access to, docs, or automations.
