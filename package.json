@@ -1,0 +1,18 @@
+{
+  "name": "clickup-workspace-tune-up",
+  "version": "1.0.0",
+  "description": "Finds what is wrong in a ClickUp workspace, proposes a cleanup, changes only what a person approves, and can undo it.",
+  "type": "module",
+  "private": true,
+  "license": "MIT",
+  "engines": { "node": ">=24.2" },
+  "scripts": {
+    "test": "node --test \"test/*.test.mjs\"",
+    "faults": "node test/faults.mjs",
+    "score": "node sample/score.mjs",
+    "sample": "node sample/make-snapshot.mjs",
+    "check": "node cli.mjs check --sample",
+    "plan": "node cli.mjs plan --sample",
+    "page": "node scripts/page.mjs"
+  }
+}

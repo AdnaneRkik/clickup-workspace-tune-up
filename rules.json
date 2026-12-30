@@ -1,0 +1,36 @@
+{
+  "timeZone": "Europe/London",
+
+  "clients": {
+    "Brindlecrust Bakery": ["Brindlecrust", "the bakery"],
+    "Ambleford Dental": ["Ambleford"],
+    "Yewtide Yoga": ["Yewtide"],
+    "Tansworth Furniture": ["Tansworth"],
+    "Muddlepaw Vets": ["Muddlepaw"],
+    "Dunmarrow Legal": ["Dunmarrow"]
+  },
+  "catchAllLists": ["Inbox", "Misc"],
+  "ownWork": ["case study", "our portfolio", "our website"],
+
+  "leads": {
+    "Brindlecrust Bakery": "Mira Solen",
+    "Ambleford Dental": "Theo Brandt",
+    "Yewtide Yoga": "Mira Solen",
+    "Tansworth Furniture": "Jonah Reed",
+    "Dunmarrow Legal": "Theo Brandt",
+    "Monthly care": "Jonah Reed",
+    "Admin": "Mira Solen",
+    "Studio website": "Ines Falk"
+  },
+  "oneUserStandsInForLeads": true,
+
+  "pausedStatuses": ["waiting for client", "on hold"],
+  "sameStatus": [["in progress", "doing", "wip"]],
+  "sameTag": [["urgent", "asap", "rush"]],
+  "sameField": [],
+
+  "smallWords": ["the", "a", "an", "of", "for", "to", "on", "in", "and", "please"],
+  "keepEmptyLists": ["Templates"],
+  "staleDays": 30,
+  "guardTag": "needs info"
+}

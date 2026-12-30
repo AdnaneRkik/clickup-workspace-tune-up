@@ -1,0 +1,9 @@
+{
+  "name": "clickup-guard",
+  "main": "lib/worker.mjs",
+  "compatibility_date": "2026-06-01",
+  "d1_databases": [
+    { "binding": "DB", "database_name": "clickup-guard", "database_id": "YOUR_DATABASE_ID" }
+  ]
+  // Secrets, set with "wrangler secret put": CLICKUP_TOKEN and WEBHOOK_SECRET
+}
