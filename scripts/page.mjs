@@ -34,7 +34,7 @@ const fill = {
   intro: `${view.esc(snapshot.workspace.name)} is an example web design studio with six clients and ${tasks.length} tasks in ClickUp. This project read all of it and found ${items.length} problems. For ${ready.length} changes it only needs your OK. The rest are questions for a person.`,
   numbers: view.numbersHtml(items), tree: view.treeHtml(snapshot, items), findings: view.findingsHtml(items, snapshot), traps,
   steps: view.stepsHtml(ready, snapshot), asks, hand, card: view.cardHtml(view.EXAMPLE, { missing: needs, comment: commentText(needs, rules.guardTag), tag: rules.guardTag, list: lists[0].name, label: 'For example' }), shots,
-  foot: `${view.esc(snapshot.workspace.name)}, its clients and its people are invented. On this page the same code runs in your browser on a copy of the sample workspace, so nothing you do here is sent anywhere. ClickUp is a trademark of its owner, and this project is not made by ClickUp.`,
+  foot: `${view.esc(snapshot.workspace.name)}, its clients and its people are examples. On this page the same code runs in your browser on a copy of the sample workspace, so nothing you do here is sent anywhere. ClickUp is a trademark of its owner, and this project is not made by ClickUp.`,
 };
 
 // Browser copies of the shared code.

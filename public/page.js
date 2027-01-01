@@ -1,8 +1,8 @@
-import { check, missingInfo, isPaused } from './lib/check.js?v=5bd2fa85';
-import { makePlan } from './lib/plan.js?v=5bd2fa85';
-import { applyToSnapshot } from './lib/simulate.js?v=5bd2fa85';
-import { commentText } from './lib/guard.js?v=5bd2fa85';
-import * as view from './view.js?v=5bd2fa85';
+import { check, missingInfo, isPaused } from './lib/check.js?v=9beb5273';
+import { makePlan } from './lib/plan.js?v=9beb5273';
+import { applyToSnapshot } from './lib/simulate.js?v=9beb5273';
+import { commentText } from './lib/guard.js?v=9beb5273';
+import * as view from './view.js?v=9beb5273';
 
 const $ = (id) => document.getElementById(id);
 const get = async (file) => { const r = await fetch(file); if (!r.ok) throw new Error(file); return r.json(); };
@@ -60,6 +60,6 @@ function guard(snapshot, rules) {
 }
 
 try {
-  const [snapshot, rules] = await Promise.all([get('snapshot.json?v=5bd2fa85'), get('rules.json?v=5bd2fa85')]);
+  const [snapshot, rules] = await Promise.all([get('snapshot.json?v=9beb5273'), get('rules.json?v=9beb5273')]);
   plan(snapshot, rules); guard(snapshot, rules);
 } catch (e) { console.error(e); $('ticked').textContent = 'The buttons did not load. Please reload the page.'; $('buttons').hidden = false; $('apply').disabled = true; }

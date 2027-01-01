@@ -63,7 +63,7 @@ npx wrangler secret put WEBHOOK_SECRET
 
 Run on December 31, 2026, in a free ClickUp workspace with the 108 sample tasks:
 
-- The check found 49 of 50 planted problems and raised no false alarm on 31 traps, the same as in the tests.
+- The check found 49 of 50 planted problems and raised no false alarm on 31 traps, the same as in the tests. The workspace was filled with the same sample, so this proves the connection, the changes and the undo, not how it does in a workspace it has never seen.
 - One change of each kind was made and undone. After the undo, a comparison of all 108 tasks with the start showed no difference.
 - Then all 21 proposed changes were made and read back. A comparison of the task data showed these changes and nothing else.
 - When ClickUp said "too many requests", the program waited and went on.

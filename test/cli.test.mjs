@@ -7,10 +7,12 @@ import { tmpdir } from 'node:os';
 import { join } from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { parseOnly } from '../cli.mjs';
-import { buildSnapshot } from '../sample/build.mjs';
+import { buildSnapshot, TAKEN_AT } from '../sample/build.mjs';
 import { createFake, TOKEN } from './fake-clickup.mjs';
 import { visible, id } from './helpers.mjs';
 
+// The sample has fixed dates, so the program under test starts on the day of the sample. Otherwise more tasks are late every day.
+const CLOCK = `data:text/javascript,const real=Date.now,back=${Date.now() - TAKEN_AT};Date.now=()=>real()-back`;
 const CLI = fileURLToPath(new URL('../cli.mjs', import.meta.url));
 
 test('--only understands numbers and ranges, and nothing else', () => {
@@ -30,7 +32,7 @@ test('the command line from read to undo, against a local server', async () => {
   await new Promise(done => server.listen(0, '127.0.0.1', done));
   const cwd = mkdtempSync(join(tmpdir(), 'tune-up-'));
   const run = (...args) => new Promise(done => {
-    const p = spawn(process.execPath, [CLI, ...args], { cwd, env: { PATH: process.env.PATH, CLICKUP_TOKEN: TOKEN, CLICKUP_BASE: `http://127.0.0.1:${server.address().port}/api` } });
+    const p = spawn(process.execPath, ['--import', CLOCK, CLI, ...args], { cwd, env: { PATH: process.env.PATH, CLICKUP_TOKEN: TOKEN, CLICKUP_BASE: `http://127.0.0.1:${server.address().port}/api` } });
     let out = '';
     p.stdout.on('data', d => { out += d; });
     p.stderr.on('data', d => { out += d; });

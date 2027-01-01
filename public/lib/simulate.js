@@ -1,6 +1,6 @@
 // Shows what the workspace looks like after the steps, without touching ClickUp. Pure code, for the page.
 
-import { allTasks, allLists } from './check.js?v=5bd2fa85';
+import { allTasks, allLists } from './check.js?v=9beb5273';
 
 export function applyToSnapshot(snapshot, steps) {
   const next = structuredClone(snapshot);

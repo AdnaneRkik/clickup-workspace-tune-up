@@ -2,7 +2,7 @@
 // A step with needs "approval" is a change the program can make after a person ticks it.
 // A step with needs "person" is a question or a manual job. The program never does it.
 
-import { allTasks, allLists, clientsIn, extraInCopy } from './check.js?v=5bd2fa85';
+import { allTasks, allLists, clientsIn, extraInCopy } from './check.js?v=9beb5273';
 
 const lower = text => String(text ?? '').trim().toLowerCase();
 

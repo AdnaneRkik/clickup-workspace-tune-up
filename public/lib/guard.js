@@ -5,8 +5,8 @@
 // It can not loop on its own changes: it looks at the task as it is now, not at the event.
 // After its own change the task already has the tag, so there is nothing left to do.
 
-import { missingInfo } from './check.js?v=5bd2fa85';
-import { toTask } from './read.js?v=5bd2fa85';
+import { missingInfo } from './check.js?v=9beb5273';
+import { toTask } from './read.js?v=9beb5273';
 
 export const EVENTS = ['taskCreated', 'taskUpdated', 'taskStatusUpdated', 'taskAssigneeUpdated', 'taskDueDateUpdated', 'taskMoved'];
 
