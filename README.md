@@ -1,5 +1,7 @@
 # ClickUp Workspace Tune-Up
 
+[![Tests](https://github.com/AdnaneRkik/clickup-workspace-tune-up/actions/workflows/tests.yml/badge.svg)](https://github.com/AdnaneRkik/clickup-workspace-tune-up/actions/workflows/tests.yml)
+
 Finds what is wrong in a ClickUp workspace, shows the proof, and proposes a cleanup. A person ticks what may change. Every change is read back and can be undone. After that, a small guard keeps the workspace clean.
 
 **Try it:** https://adnaneautomations.com/demos/clickup-workspace-tune-up/
